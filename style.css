@@ -981,43 +981,125 @@ section{
 =================================== */
 
 .light-mode{
-
     background:#F8FAFC;
-
     color:#111827;
-
 }
 
+/* Navbar */
 .light-mode .navbar{
-
-    background:white;
-
+    background:#ffffff;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
 }
 
+.light-mode .logo,
+.light-mode .nav-links a{
+    color:#111827;
+}
+
+/* Sections */
 .light-mode .about,
 .light-mode .projects,
+.light-mode .skills,
 .light-mode .contact{
-
     background:#F1F5F9;
-
 }
 
+/* Cards */
 .light-mode .skill-card,
 .light-mode .project-card,
 .light-mode .about-details div,
 .light-mode .contact-form input,
 .light-mode .contact-form textarea{
-
-    background:white;
-
+    background:#ffffff;
     color:#111827;
-
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
 }
 
+/* Headings */
+.light-mode h1,
+.light-mode h2,
+.light-mode h3,
+.light-mode h4,
+.light-mode h5,
+.light-mode h6{
+    color:#111827;
+}
+
+/* Paragraphs */
 .light-mode p{
+    color:#4B5563;
+}
 
+/* About Details */
+.light-mode .about-details div p,
+.light-mode .about-details div span{
     color:#374151;
+}
 
+/* Project Cards */
+.light-mode .project-card h3{
+    color:#111827;
+}
+
+.light-mode .project-card p{
+    color:#4B5563;
+}
+
+/* Resume */
+.light-mode .resume p{
+    color:#4B5563;
+}
+
+/* Contact */
+.light-mode .contact-info p{
+    color:#4B5563;
+}
+
+.light-mode .contact-form input::placeholder,
+.light-mode .contact-form textarea::placeholder{
+    color:#6B7280;
+}
+
+/* Footer */
+.light-mode .footer{
+    background:#E5E7EB;
+}
+
+.light-mode .footer h2{
+    color:#111827;
+}
+
+.light-mode .footer p{
+    color:#374151;
+}
+
+.light-mode .social-icons a{
+    color:#2563EB;
+    border-color:#2563EB;
+}
+
+.light-mode .social-icons a:hover{
+    background:#2563EB;
+    color:#fff;
+}
+/* Hero Outline Button */
+.light-mode .btn-outline{
+    background: transparent;
+    color: #2563EB;
+    border: 2px solid #2563EB;
+}
+
+.light-mode .btn-outline:hover{
+    background: #2563EB;
+    color: #ffffff;
+}
+.light-mode .btn{
+    background: #2563EB;
+    color: #ffffff;
+}
+
+.light-mode .btn:hover{
+    background: #1D4ED8;
 }
 
 /* ===================================
