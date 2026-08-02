@@ -689,6 +689,10 @@ section{
     overflow:hidden;
     transition:.4s;
     position:relative;
+
+    /* NEW */
+    display:flex;
+    flex-direction:column;
 }
 
 .project-card:hover{
@@ -710,17 +714,27 @@ section{
     padding:0 20px 20px;
     color:#CBD5E1;
     line-height:1.7;
+
+    /* NEW */
+    flex-grow:1;
+}
+
+.project-links{
+    display:flex;
+    gap:15px;
+    padding:0 20px 20px;
+    margin-top:auto;
 }
 
 .project-btn{
     display:inline-block;
-    margin:0 10px 20px 20px;
     padding:10px 18px;
     text-decoration:none;
     background:#3B82F6;
     color:white;
     border-radius:8px;
     transition:.3s;
+    text-align:center;
 }
 
 .project-btn:hover{
